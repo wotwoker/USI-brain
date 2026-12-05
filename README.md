@@ -27,7 +27,7 @@
   <a href="https://github.com/wotwoker/USI-brain">
     <img src="https://img.shields.io/badge/GitHub-Project_Repo-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project Website Repository">
   </a>
-  <a href="https://github.com/SKY-Zhu-91/USI-Brain">
+  <a href="https://github.com/wotwoker/USI-brain">
     <img src="https://img.shields.io/badge/GitHub-Research_Code-245B78?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Research Code Repository">
   </a>
   <a href="https://huggingface.co/USI-Brain">
@@ -76,7 +76,7 @@ The project introduces a **spatial data engine** that connects enhanced underwat
 
 - [x] **2026.11.05** — 📄 Paper released on [arXiv](https://arxiv.org/abs/2611.06040).
 - [x] **2026.11.15** — 🤗 Model weights released on [Hugging Face](https://huggingface.co/USI-Brain).
-- [ ] **2026.11.24 · Planned** — 💻 Code release in the [USI-Brain code repository](https://github.com/SKY-Zhu-91/USI-Brain).
+- [ ] **2026.11.24 · Planned** — 💻 Code release in the [USI-Brain project repository](https://github.com/wotwoker/USI-brain).
 - [x] **2026.12.05** — 📊 [USI-Bench release](benchmarks/usi/README.md).
 
 ## USI-Bench images
@@ -135,10 +135,10 @@ This repository hosts the USI-Brain project page and the USI-Bench evaluation re
 | 📄 Paper | [arXiv:2611.06040](https://arxiv.org/abs/2611.06040) |
 | 📊 USI-Bench | [Image gallery](https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/) · [Evaluation guide](benchmarks/usi/README.md) · [Subsets and tasks](benchmarks/usi/docs/DATA.md) |
 | 🗂️ Website source | [wotwoker/USI-brain](https://github.com/wotwoker/USI-brain) |
-| 💻 Research code | [SKY-Zhu-91/USI-Brain](https://github.com/SKY-Zhu-91/USI-Brain) |
+| 💻 Research code | [wotwoker/USI-brain](https://github.com/wotwoker/USI-brain) |
 | 🤗 Model weights | [Hugging Face organization](https://huggingface.co/USI-Brain) |
 
-Research code will be released separately in the [USI-Brain code repository](https://github.com/SKY-Zhu-91/USI-Brain). Model weights are available through our [Hugging Face organization](https://huggingface.co/USI-Brain).
+Research code will be released in the [USI-Brain project repository](https://github.com/wotwoker/USI-brain). Model weights are available through our [Hugging Face organization](https://huggingface.co/USI-Brain).
 
 ## 📝 Citation
 
