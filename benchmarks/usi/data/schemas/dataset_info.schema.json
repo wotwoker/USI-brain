@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "USI-Bench release descriptor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "benchmark_version",
+    "release_revision",
+    "benchmark",
+    "split",
+    "qa_count",
+    "image_count",
+    "task_label_count",
+    "image_root",
+    "files",
+    "schemas",
+    "join_key",
+    "image_join_key",
+    "coordinate_formats",
+    "sha256",
+    "fingerprint"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "benchmark_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "release_revision": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "benchmark": {
+      "const": "USI-Bench"
+    },
+    "split": {
+      "const": "test"
+    },
+    "qa_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "image_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "task_label_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "image_root": {
+      "enum": [
+        ".",
+        ".."
+      ]
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "annotations",
+        "inputs",
+        "ground_truth",
+        "image_manifest",
+        "image_qa_index",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "annotations": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "inputs": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "ground_truth": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "image_manifest": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "image_qa_index": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "tasks": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        }
+      }
+    },
+    "schemas": {
+      "type": "object",
+      "required": [
+        "inputs",
+        "ground_truth",
+        "image_qa_index",
+        "dataset_info"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "inputs": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "ground_truth": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "image_qa_index": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        },
+        "dataset_info": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+        }
+      }
+    },
+    "join_key": {
+      "const": "id"
+    },
+    "image_join_key": {
+      "const": "image_id"
+    },
+    "coordinate_formats": {
+      "type": "object",
+      "required": [
+        "xywh_normalized_0_1000",
+        "xyxy_normalized_0_1000"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "xywh_normalized_0_1000": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "xyxy_normalized_0_1000": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "fingerprint": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}
