@@ -2,6 +2,12 @@
 
 USI-Bench v1.0.0 evaluates underwater visual understanding and spatial reasoning on 6,525 questions across 230 images. Run the commands below from the repository root. For the test set breakdown, see [Subsets and tasks](docs/DATA.md).
 
+| Main | Visibility (blue) | Coral (bleached) |
+| :---: | :---: | :---: |
+| <a href="https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/#image_0002"><img src="data/benchmark/images/image_0002.jpg" width="165" alt="Fish swimming among coral on a colorful reef"></a> | <a href="https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/#image_0204"><img src="data/benchmark/images/image_0204.jpg" width="165" alt="Two scuba divers above the seabed in blue water"></a> | <a href="https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/#image_0221"><img src="data/benchmark/images/image_0221.jpg" width="165" alt="Overhead reef survey photograph with pale coral colonies"></a> |
+
+[Browse all 230 images](https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/) · [Image index](data/image_manifest.csv) · [Image credits](docs/image-licenses/README.md)
+
 ## Set up the environment
 
 Use Python 3.10 or later. The evaluation client can run on a CPU when the model and judge are served through APIs.
@@ -16,14 +22,14 @@ On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.p
 
 ## Prepare the images
 
-Get the source images and arrange them as shown in [Image sources and setup](docs/IMAGES.md). Prepare and verify your local copy with the following commands.
+A clone includes 120 images. Run the downloader to fetch the remaining 110 RUOD images, then validate the full set.
 
 ```bash
-python benchmarks/usi/prepare_images.py --source-root /path/to/source-images
-python benchmarks/usi/validate_benchmark.py --data-dir benchmarks/usi/data
+python benchmarks/usi/download_images.py
+python benchmarks/usi/validate_benchmark.py
 ```
 
-Validation checks all 230 image files against the manifest and verifies the links between images, questions and reference answers. On a fresh clone, add `--indexes-only` to the validation command to check the indexes before downloading images.
+The validator checks each image against its recorded checksum and matches questions to images and reference answers. For offline setup with existing source files, see [Image sources and offline setup](docs/IMAGES.md).
 
 ## Generate predictions
 

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USI-Bench Image Gallery · USI-Brain</title>
+  <link rel="icon" href="../../../assets/favicon.svg">
+  <link rel="stylesheet" href="gallery.css">
+  <script type="module" src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <a href="../../../">← USI-Brain</a>
+    <a href="https://github.com/wotwoker/USI-brain/blob/main/benchmarks/usi/docs/IMAGES.md">Get the images ↗</a>
+  </header>
+  <main>
+    <h1>USI-Bench image gallery</h1>
+    <div class="controls">
+      <label>Subset
+        <select id="subset" disabled>
+          <option value="all">All images</option><option value="main">Main</option>
+          <option value="visibility">Visibility</option><option value="coral">Coral</option>
+        </select>
+      </label>
+      <label>Image <select id="image-picker" disabled></select></label>
+      <nav aria-label="Browse images">
+        <button type="button" id="previous" disabled>← Previous</button>
+        <button type="button" id="next" disabled>Next →</button>
+      </nav>
+    </div>
+    <figure>
+      <div class="frame" id="frame">
+        <span role="status" id="status">Loading images…</span>
+        <noscript>Enable JavaScript to browse the images.</noscript>
+      </div>
+      <figcaption>
+        <div><strong id="caption-id"></strong> <span id="position"></span><p id="metadata"></p></div>
+        <a href="#" id="original" target="_blank" rel="noopener noreferrer" hidden>Open original ↗</a>
+      </figcaption>
+    </figure>
+  </main>
+</body>
+</html>

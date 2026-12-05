@@ -79,6 +79,12 @@ The project introduces a **spatial data engine** that connects enhanced underwat
 - [ ] **2026.11.24 · Planned** — 💻 Code release in the [USI-Brain code repository](https://github.com/SKY-Zhu-91/USI-Brain).
 - [x] **2026.12.05** — 📊 [USI-Bench release](benchmarks/usi/README.md).
 
+## USI-Bench images
+
+<a href="https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/#image_0002"><img src="benchmarks/usi/data/benchmark/images/image_0002.jpg" width="180" alt="Fish swimming among coral on a colorful reef"></a>
+
+[Browse all 230 benchmark images](https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/) · [View the image index](benchmarks/usi/data/image_manifest.csv) · [Prepare images for evaluation](benchmarks/usi/docs/IMAGES.md)
+
 ## ✨ Highlights
 
 - 🧠 **USI-Brain:** an underwater vision-language model adapted from Qwen3-VL-8B-Instruct.
@@ -127,7 +133,7 @@ This repository hosts the USI-Brain project page and the USI-Bench evaluation re
 | :--- | :--- |
 | 🌐 Project website | [wotwoker.github.io/USI-brain](https://wotwoker.github.io/USI-brain/) |
 | 📄 Paper | [arXiv:2611.06040](https://arxiv.org/abs/2611.06040) |
-| 📊 USI-Bench | [Evaluation guide](benchmarks/usi/README.md) · [Subsets and tasks](benchmarks/usi/docs/DATA.md) |
+| 📊 USI-Bench | [Image gallery](https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/) · [Evaluation guide](benchmarks/usi/README.md) · [Subsets and tasks](benchmarks/usi/docs/DATA.md) |
 | 🗂️ Website source | [wotwoker/USI-brain](https://github.com/wotwoker/USI-brain) |
 | 💻 Research code | [SKY-Zhu-91/USI-Brain](https://github.com/SKY-Zhu-91/USI-Brain) |
 | 🤗 Model weights | [Hugging Face organization](https://huggingface.co/USI-Brain) |
