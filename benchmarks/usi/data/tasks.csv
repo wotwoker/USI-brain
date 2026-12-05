@@ -1,0 +1,22 @@
+task_type,task_name,qa_count
+T1,Object identification,471
+T2,Visual grounding,425
+T3,Counting,217
+T4,Attribute description,636
+T5,Spatial relationships,800
+T6,Scene description,230
+T7,Action recognition,252
+T8,Health and bleaching status,161
+T9,Imaging conditions,405
+T10,Ecological relationships,243
+T11,Structural integrity,215
+T12,Growth conditions,118
+T13,Functional reasoning,187
+T14,Relative depth and spatial layers,271
+T15,Multi-instance detection,253
+T16,Region description,265
+T17,Object-to-object distance,339
+T18-a,Camera viewpoint,227
+T18-b,Occlusion,246
+T18-c,Depth ordering,295
+T18-d,Foreground and background reasoning,269

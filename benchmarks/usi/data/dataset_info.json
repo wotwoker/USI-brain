@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark": "USI-Bench",
+  "split": "test",
+  "qa_count": 6525,
+  "image_count": 230,
+  "task_label_count": 21,
+  "image_root": ".",
+  "files": {
+    "annotations": "annotations.json",
+    "inputs": "inputs.jsonl",
+    "ground_truth": "ground_truth.jsonl",
+    "image_manifest": "image_manifest.csv",
+    "image_qa_index": "image_qa_index.json",
+    "tasks": "tasks.csv"
+  },
+  "join_key": "id",
+  "image_join_key": "image_id",
+  "coordinate_formats": {
+    "xywh_normalized_0_1000": "[x,y,width,height]; top-left origin; normalized independently by image width/height",
+    "xyxy_normalized_0_1000": "[x1,y1,x2,y2]; top-left and bottom-right corners; normalized independently by image width/height"
+  },
+  "sha256": {
+    "annotations.json": "943eeccebd64d0906a41e7d0fe1d0088146ebc2e8e58708ef2c0fa7d6b302aae",
+    "inputs.jsonl": "fad53f7455ad9501b88b8eeaa3a4eb06e0d72e7bd185b6313a457b825c1b2178",
+    "ground_truth.jsonl": "e6842fedf55a2fbdcedb027a9c852a30faf1a4167e411f6fef951602245bc169",
+    "image_manifest.csv": "f1c38172d0edd08f8b193aa331a4b983dd1ec871757dfa1af153d5be44325471",
+    "image_qa_index.json": "807e59332d40e43f039eeb05e90795ffc641d49b02c2e5223eae99ac54ba3351",
+    "tasks.csv": "73db091deb2ac0022436f3be0c1af7c28d8dce07a30921cf6d662814735f3e7d",
+    "schemas/inputs.schema.json": "f7b4cb0d2b6c3e94edd85867796b1e0b16d2dbd895379f1c02ae9546258e684f",
+    "schemas/ground_truth.schema.json": "31435039a3aab157d133388df79eb17a4acfb56d84f6162a324ae72604681b14",
+    "schemas/image_qa_index.schema.json": "6e57a57bf3926a1b019a95c7dd9992d5929348d4dddfefd35cd17bfd63654af5",
+    "schemas/dataset_info.schema.json": "d9c52ec1ca18316c468620885636b5041f8c2dfc0d007547c06d838cf44bdb94"
+  },
+  "release_revision": "2026-11-28",
+  "$schema": "schemas/dataset_info.schema.json",
+  "benchmark_version": "1.0.0",
+  "schemas": {
+    "inputs": "schemas/inputs.schema.json",
+    "ground_truth": "schemas/ground_truth.schema.json",
+    "image_qa_index": "schemas/image_qa_index.schema.json",
+    "dataset_info": "schemas/dataset_info.schema.json"
+  },
+  "fingerprint": "af28d72bcc9ee23221f76a5dc1e4f6d1fa34606e9a950a3067a4ca35103b644d"
+}
