@@ -1,21 +1,34 @@
-# Prepare the benchmark images
+# USI-Bench images
 
-Download the original JPEGs from the four datasets below. Extract the image files anywhere under one local directory, with enough space for the upstream archives you choose. The [image manifest](../data/image_manifest.csv) lists each of the 230 source filenames.
+[Browse all 230 images](https://wotwoker.github.io/USI-brain/benchmarks/usi/gallery/) by subset or look up a benchmark ID in the [image index](../data/image_manifest.csv). The index gives each image’s dataset, original filename, benchmark path and SHA-256 checksum.
 
-| Dataset | Benchmark images | Where to look |
+## Local evaluation
+
+A clone includes 120 original images in [`data/benchmark/images/`](../data/benchmark/images/). From the repository root, run these commands to download the remaining images and validate the full set.
+
+```sh
+python benchmarks/usi/download_images.py
+python benchmarks/usi/validate_benchmark.py
+```
+
+The downloader reuses images whose checksums match the index. If interrupted, rerun the same command.
+
+| Dataset | Images | Availability |
 | --- | ---: | --- |
-| [RUOD](https://github.com/xiaoDetection/RUOD) | 110 | The original release is available from the authors. The [Hugging Face mirror](https://huggingface.co/datasets/Mortallll/RUOD) uses `coco/train/` for the manifest’s training images and `coco/val/` for its test, blur, color and light images. |
-| [UIIS](https://huggingface.co/datasets/LiamLian0727/UIIS) | 80 | The original JPEGs are available individually under `train/` and `val/`. |
-| [USIS10K](https://huggingface.co/datasets/LiamLian0727/USIS10K) | 30 | Extract the images from `USIS10K.zip`. The archive contains the `USIS10K/train/`, `USIS10K/val/` and `USIS10K/test/` directories. |
-| [CoralVQA](https://huggingface.co/datasets/CoralReefData/CoralVQA) | 10 | The required JPEGs are at the root of `CoralVQA_Image.zip`. |
+| [UIIS](https://huggingface.co/datasets/LiamLian0727/UIIS) | 80 | Included in the repository |
+| [USIS10K](https://huggingface.co/datasets/LiamLian0727/USIS10K) | 30 | Included in the repository |
+| [CoralVQA](https://huggingface.co/datasets/CoralReefData/CoralVQA) | 10 | Included in the repository |
+| [RUOD](https://github.com/dlut-dimt/RUOD) | 110 | The gallery and downloader use the [public mirror](https://huggingface.co/datasets/Mortallll/RUOD). |
 
-Run these commands from the root of this repository. Replace `/path/to/source-images` with the directory containing your extracted files.
+See [image credits and terms](image-licenses/README.md) for attribution.
+
+## Offline setup
+
+If you already have the source files, extract them under a single directory. Keep their original bytes so the checksums match. Substitute that directory below.
 
 ```sh
 python benchmarks/usi/prepare_images.py --source-root /path/to/source-images
-python benchmarks/usi/validate_benchmark.py --data-dir benchmarks/usi/data
+python benchmarks/usi/validate_benchmark.py
 ```
-
-Preparation matches files by byte size and SHA-256 and copies the matching originals to `benchmarks/usi/data/benchmark/images/`. The upstream directory structure can vary. Resizing or recompressing a JPEG changes its checksum. You can rerun the command after adding missing originals. Existing images with matching checksums are reused.
 
 Continue with the [evaluation guide](../README.md).
