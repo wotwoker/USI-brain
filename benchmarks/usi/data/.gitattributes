@@ -1,0 +1,4 @@
+# Preserve the bytes covered by the release checksums on every platform.
+*.json -text
+*.jsonl -text
+*.csv -text

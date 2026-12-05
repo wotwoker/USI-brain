@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "USI-Bench inference input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "image_id",
+    "image",
+    "task_type",
+    "answer_format",
+    "question"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "image_id": {
+      "type": "string",
+      "pattern": "^image_[0-9]{4}$"
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9_./-]+$"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18-a",
+        "T18-b",
+        "T18-c",
+        "T18-d"
+      ]
+    },
+    "answer_format": {
+      "type": "string",
+      "enum": [
+        "single_choice",
+        "multi_choice",
+        "ranking",
+        "single_bbox",
+        "detection",
+        "yes_no",
+        "count",
+        "description",
+        "short_answer"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "coordinate_format": {
+      "type": "string",
+      "enum": [
+        "xywh_normalized_0_1000",
+        "xyxy_normalized_0_1000"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "task_type": {
+            "enum": [
+              "T2",
+              "T15"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "coordinate_format"
+        ],
+        "properties": {
+          "coordinate_format": {
+            "const": "xywh_normalized_0_1000"
+          }
+        }
+      }
+    }
+  ]
+}

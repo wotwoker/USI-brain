@@ -1,0 +1,7 @@
+# Local USI-Bench environment, images and evaluation outputs
+/.venv/
+/.env
+/.env.local
+/outputs/
+/benchmarks/usi/data/benchmark/images/
+__pycache__/

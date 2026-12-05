@@ -77,9 +77,7 @@ The project introduces a **spatial data engine** that connects enhanced underwat
 - [x] **2026.11.05** — 📄 Paper released on [arXiv](https://arxiv.org/abs/2611.06040).
 - [x] **2026.11.15** — 🤗 Model weights released on [Hugging Face](https://huggingface.co/USI-Brain).
 - [ ] **2026.11.24 · Planned** — 💻 Code release in the [USI-Brain code repository](https://github.com/SKY-Zhu-91/USI-Brain).
-- [ ] **2026.11.24 · Planned** — 📊 USI-Bench release.
-
-> 🚀 **Coming soon:** Code and USI-Bench are scheduled for release on **November 24, 2026**. Stay tuned!
+- [x] **2026.12.05** — 📊 [USI-Bench release](benchmarks/usi/README.md).
 
 ## ✨ Highlights
 
@@ -123,12 +121,13 @@ See the [paper](https://arxiv.org/abs/2611.06040) and [project website](https://
 | **Dawei Zhao** | Harbin Engineering University | Corresponding author |
 ## 📁 About This Repository
 
-This repository contains the **static project page** for USI-Brain, including the paper, figures, responsive styles, and lightweight browser interactions. The website is implemented with plain HTML, CSS, and JavaScript and is hosted with GitHub Pages.
+This repository hosts the USI-Brain project page and the USI-Bench evaluation release.
 
 | Resource | Link |
 | :--- | :--- |
 | 🌐 Project website | [wotwoker.github.io/USI-brain](https://wotwoker.github.io/USI-brain/) |
 | 📄 Paper | [arXiv:2611.06040](https://arxiv.org/abs/2611.06040) |
+| 📊 USI-Bench | [Evaluation guide](benchmarks/usi/README.md) · [Subsets and tasks](benchmarks/usi/docs/DATA.md) |
 | 🗂️ Website source | [wotwoker/USI-brain](https://github.com/wotwoker/USI-brain) |
 | 💻 Research code | [SKY-Zhu-91/USI-Brain](https://github.com/SKY-Zhu-91/USI-Brain) |
 | 🤗 Model weights | [Hugging Face organization](https://huggingface.co/USI-Brain) |
